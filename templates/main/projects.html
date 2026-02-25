@@ -9,7 +9,7 @@
         {% for i in details %}
         <div class="project-container">
             <div class="child-container" id="child">
-                <img src="{{ i.image.url }}" alt="Project-Image" class="image">
+                <img src="{% static 'main/icons/' %}{{ i.image }}" alt="Project-Image" class="image">
                 <h1 id="title">
                     {{ i.title }}
                 </h1>

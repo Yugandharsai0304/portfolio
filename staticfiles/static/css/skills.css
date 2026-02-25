@@ -1,0 +1,125 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+#body_3{
+    background-image: linear-gradient(white,rgb(116, 154, 141));
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-repeat: no-repeat;
+}
+#skills_id{
+    text-align: center;
+    font-size: clamp(32px, 6vw, 50px);
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: black;
+}
+.container_skills{
+    width: 100%;
+    max-width: 1230px;
+    min-height: 500px;  
+    /* border: 2px solid black; */
+    /* border-radius: 60px; */
+    margin: 80px auto;
+    /* box-shadow: 0px 20px 50px  black; */
+}
+@media (max-width: 600px){
+   .container_skills{
+    width: 100%;
+    max-width: 1230px;
+    min-height: 500px;  
+    /* border: 2px solid black; */
+    /* border-radius: 60px; */
+    margin: 140px auto;
+    /* box-shadow: 0px 20px 50px  black; */
+} 
+}
+.child_div{
+    width: 35%;
+    height: 210px;
+    border: 1px solid black;
+    border-radius: 20px;
+    float: left;
+    text-align: center;
+    margin: 20px 90px 20px 90px;
+    font-size: 25px;
+    font-weight: bold;
+    box-shadow: 0px 10px 30px  black;
+}
+@media (max-width: 600px){
+    .child_div{
+    width: 85%;
+    height: 100px;
+    border: 1px solid black;
+    border-radius: 20px;
+    /* float: left; */
+    text-align: center;
+    margin: 20px 30px 10px 30px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0px 10px 30px  black;
+}
+}
+.skill-list{
+    list-style: none;
+    font-size: 15px;
+    display: flex;
+    gap: 90px;
+    justify-content: center;
+    margin: 60px;
+}
+@media (max-width: 600px){
+    .skill-list{
+        list-style: none;
+        font-size: 10px;
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        margin: 10px;
+}
+}
+.site-footer3{
+    background-color: rgb(10, 72, 52);
+    color: white;
+    margin: 0px 200px 10px 200px;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer-content3{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+@media (max-width: 600px){
+
+    .site-footer3{
+        margin: 20px 15px;
+        padding: 15px;
+        border-radius: 24px;
+        font-size: 0.85rem;  
+    }
+
+    .footer-content3{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+.icons{
+    width: 65px;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.icons:hover{
+    transform: translateY(-6px);
+}
+@media (max-width: 600px){
+    .icons{
+    width: 58px;
+}
+}
