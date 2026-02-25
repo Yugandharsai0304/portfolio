@@ -1,0 +1,31 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}My Portfolio{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'css/base.css' %}">
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <link rel="stylesheet" href="{% static 'css/about.css' %}">
+    <link rel="stylesheet" href="{% static 'css/skills.css' %}">
+    <link rel="stylesheet" href="{% static 'css/projects.css' %}">
+    <!-- <link rel="stylesheet" href="{% static 'css/contact.css' %}"> -->
+</head>
+<body>
+    <div id="div1">
+        <nav id="nav">
+            <a href="{% url 'main:home' %}" class="nav-btn">Home</a>
+            <a href="{% url 'main:about' %}" class="nav-btn">About</a>
+            <a href="{% url 'main:skills' %}" class="nav-btn">Skills</a>
+            <a href="{% url 'main:projects' %}" class="nav-btn">Projects</a>
+            <!-- <a href="{% url 'main:contact' %}" class="nav-btn">Contact</a> -->
+        </nav>
+    </div>
+    <div>
+        {% block content %}
+
+        {% endblock %}
+    </div>
+</body>
+</html>

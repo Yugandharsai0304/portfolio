@@ -1,0 +1,40 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}Project{% endblock %}
+{% block content %}
+    <div class="body4">
+        <h1 id="project_id">
+            Projects
+        </h1>
+        {% for i in details %}
+        <div class="project-container">
+            <div class="child-container" id="child">
+                <img src="{{ i.image.url }}" alt="Project-Image" class="image">
+                <h1 id="title">
+                    {{ i.title }}
+                </h1>
+                <p id="description">
+                    {{ i.description }}
+                </p>
+            </div>
+            <div class="child-container">
+                <div class="sub-child">
+                    <h1 id="tech">Technologies :</h1>
+                    {% for tech in i.tech_list %}
+                    <button class="tech_buttons">{{ tech }}</button>
+                    {% endfor %}
+                </div>
+                <a href="https://my-web-unxm.onrender.com" class="link" target="_blank" id="project-link">Project link</a>
+                <a href="https://github.com/Yugandharsai0304/my-web" class="link" target="_blank" id="github-link">GitHub link</a>
+            </div>
+        </div>
+        {% endfor %}
+        <footer class="site-footer4">
+            <div class="footer-content4">
+                <p>📧 bonuyugandharsai@gmail.com</p>
+                <p>📞 +91 9491272386</p>
+                <p>📍 Hyderabad, India</p>
+            </div>
+        </footer>
+    </div>
+{% endblock %}

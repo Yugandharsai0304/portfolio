@@ -1,0 +1,67 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}Skills{% endblock %}
+{% block content %}
+    <div id="body_3">
+        <div class="container_skills">
+            <h1 id="skills_id">
+                Skills
+            </h1>
+            <div class="child_div">Frontend Skills 
+                <ul class="skill-list">
+                    <li>
+                        <img src="{% static 'main/icons/html5.png' %}" class="icons">
+                        HTML
+                    </li>
+                    <li>
+                        <img src="{% static 'main/icons/css-3.png' %}" class="icons">    
+                        CSS
+                    </li>
+                    <li>
+                        <img src="{% static 'main/icons/java-script.png' %}" class="icons">    
+                        JavaScript
+                    </li>
+                </ul>
+            </div>
+            <div class="child_div">Backend Skills
+                <ul class="skill-list">
+                    <li>
+                        <img src="{% static 'main/icons/python.png' %}" class="icons"><br>    
+                        Python
+                    </li>
+                    <li>
+                        <img src="{% static 'main/icons/django.png' %}" class="icons">  <br>  
+                        Django
+                    </li>
+                </ul>
+            </div>
+            <div class="child_div">Database Skills
+                <ul class="skill-list">
+                    <li>
+                        <img src="{% static 'main/icons/sql-server.png' %}" class="icons"><br>
+                        SQL
+                    </li>
+                </ul>
+            </div>
+            <div class="child_div">Tools
+                <ul class="skill-list">
+                    <li>
+                        <img src="{% static 'main/icons/github.png' %}" class="icons"> <br>   
+                        GitHub
+                    </li>
+                    <li>
+                        <img src="{% static 'main/icons/logo.png' %}" class="icons"> <br>   
+                        VsCode
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <footer class="site-footer3">
+            <div class="footer-content3">
+                <p>📧 bonuyugandharsai@gmail.com</p>
+                <p>📞 +91 9491272386</p>
+                <p>📍 Hyderabad, India</p>
+            </div>
+        </footer>
+    </div>
+{% endblock %}

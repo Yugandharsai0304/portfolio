@@ -1,0 +1,184 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.body4{
+    background-image: linear-gradient(white, rgb(55, 81, 100));
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-repeat: no-repeat;
+}
+#project_id{
+    text-align: center;
+    font-size: clamp(32px, 6vw, 40px);
+    margin-top: 65px;
+    margin-bottom: 5px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: rgb(82, 92, 99);
+}
+@media (max-width: 600px){
+    #project_id{
+        margin-top: 155px;
+}
+}
+.project-container{
+    margin: 30px auto;
+    width: 100%;
+    max-width: 1350px;
+    min-height: 450px;
+    border-radius: 60px;
+}
+@media (max-width: 600px){
+    .project-container{
+        margin: 66px auto;
+    }
+}
+.child-container{
+    width: 50%;
+    height: 450px;
+    float: left;
+}
+#child{
+    border-right: 2px solid black;
+}
+#title{
+    font-size: 20px;
+    margin: 25px 0px 0px 210px;
+    color: rgb(43, 42, 42);
+}
+.image{
+    width: 300px;
+    border-radius: 120px;
+    margin: 5px 0px 0px 180px;
+    transition: transform 0.4s ease;
+}
+.image:hover{
+    transform: scale(1.05);
+}
+@media (max-width: 600px){
+    .image{
+        width: 160px;
+        border-radius: 60px;
+        margin: 25px 0px  0px 23px;
+}
+    #title{
+    font-size: 10px;
+    margin: 15px 0px 0px 40px;
+    color: rgb(51, 50, 50);
+}
+}
+#description{
+    font-size: 20px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    line-height: 1.6;
+    margin: 30px auto;
+    text-align: center;
+}
+@media (max-width: 600px){
+    #description{
+        font-size: 13px;
+        font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        line-height: 1.7;
+        margin: 40px auto;
+        text-align: center;
+}
+}
+.sub-child{
+    width: 100%;
+    height: 60%;
+    float: left;
+}
+#tech{
+    text-align: center;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+}
+.tech_buttons{
+    margin: 40px 10px 20px 50px;
+    background-color: rgb(55, 81, 100);
+    border-radius: 20px;
+    border: none;
+    height: 25px;
+    width: 70px;
+    color: white;
+    transition: transform 0.4s ease;
+}
+.tech_buttons:hover{
+    transform: translateY( -6px);
+}
+@media (max-width: 600px){
+    #tech{
+        text-align: center;
+        margin: 20px auto;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        font-size: 15px;
+}
+    .tech_buttons{
+        margin: 0px 0px 5px 70px;
+        background-color: rgb(55, 81, 100);
+        border-radius: 20px;
+        border: none;
+        height: 25px;
+        width: 70px;
+        color: white;
+}
+}
+.link{
+    text-decoration: none;
+    display: flex;
+    color: white;
+    font-size: 30px;
+    margin: 30px auto;
+    width: fit-content;
+    background-color: rgb(14, 44, 65);
+    border-radius: 20px;
+    padding: 5px 15px 5px 15px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    transition: transform 0.4s ease;
+}
+.link:hover{
+    transform: translateY( -6px);
+}
+@media (max-width: 600px){
+    .link{
+        text-decoration: none;
+        margin: 40px auto;
+        color: white;
+        font-size: 15px;
+        background-color: rgb(14, 44, 65);
+        border-radius: 20px;
+        padding: 5px 15px 5px 15px;
+}
+}
+.site-footer4{
+    background-color: rgb(21, 43, 58);
+    color: white;
+    margin: 61px 200px 0px 200px;
+    padding: 15px;
+    border-radius: 20px;
+    font-size: clamp(0.8rem, 1vw, 1rem);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.footer-content4{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+    flex-wrap: wrap;
+    text-align: center;
+}
+@media (max-width: 600px){
+
+    .site-footer4{
+        margin: 30px 15px;
+        padding: 15px;
+        border-radius: 24px;
+        font-size: 0.85rem;  
+    }
+
+    .footer-content4{
+        flex-direction: column;
+        gap: 15px;
+    }
+}
